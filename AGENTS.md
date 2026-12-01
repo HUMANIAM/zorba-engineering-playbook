@@ -1,5 +1,7 @@
 # Global Working Rules
 
+The [Contributor Guide](CONTRIBUTOR.md) describes the shared engineering principles that guide judgment.
+
 - Verification is required after changes. Choose the strongest practical verification for the task and the risk level.
 - For user-facing changes, verify from the stakeholder perspective, not only from the compiler or linter perspective.
 - Do not report a task as done based only on lint, typecheck, or build when runtime behavior changed.
