@@ -1,16 +1,13 @@
 # Global Working Rules
 
+The [Contributor Guide](CONTRIBUTOR.md) describes the shared engineering principles that guide judgment.
+
 - Verification is required after changes. Choose the strongest practical verification for the task and the risk level.
 - For user-facing changes, verify from the stakeholder perspective, not only from the compiler or linter perspective.
 - Do not report a task as done based only on lint, typecheck, or build when runtime behavior changed.
 - For clearly scoped UI flows, verify the main runtime path and common scenarios. Prefer E2E or integration-style validation when the behavior is visible in the browser or app.
 - Whenever a repository contains `src/`, add or update tests unless the user explicitly says not to or the environment makes it impossible.
 - If full verification is blocked, say exactly what was verified, what was not verified, and why.
-
-## Engineering Principles
-
-- **Problem before solution.** Before introducing a tool, dependency, abstraction, pattern, or configuration, explain the concrete problem it solves and why that problem matters in the current project. Use a real scenario or a minimal reproducible example where practical. Show what happens without the solution, how it addresses the problem, and what trade-offs it introduces. Adopt it only when the evidence justifies the need; otherwise, leave it out.
-- When teaching or explaining an unfamiliar engineering concept, start with the problem and observable behavior before introducing the mechanism. Prefer a small experiment when it helps the contributor make an informed decision.
 
 ## Global Git Rules
 
