@@ -10,6 +10,7 @@ This guide describes the engineering mindset shared by human and AI contributors
 - **Knowledge lives with its owner.** Engineering knowledge says how to work; project knowledge says what the system is and how it is built, tested and deployed. Engineering guidance references the project's own sources, such as its CI workflows, build and deployment configuration and designs, and never copies them. A copy drifts from its source.
 - **The agreed contract wins.** When test data, fixtures or older artifacts disagree with an agreed contract, change them to match the contract. Do not add a translation layer that keeps both versions alive.
 - **Plans match the work.** A task's scope names every artifact the work changes. When the work changes, update the plan with it, so a reviewer never has to reconcile the two.
+- **People stay in the loop.** AI helps a system evolve; people keep understanding and owning it. Finish every review steadily and responsibly: pay down review debt in small, understandable steps instead of letting it pile up or waving changes through. Whether a change looks important is not the question; staying in the loop is. Humans and AI work together so each does its job well, and the system grows without becoming chaotic or hard to maintain.
 
 Apply these principles in the context of the work. They do not require additional artifacts, procedures, experiments or documentation for their own sake.
 
