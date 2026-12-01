@@ -7,6 +7,11 @@
 - Whenever a repository contains `src/`, add or update tests unless the user explicitly says not to or the environment makes it impossible.
 - If full verification is blocked, say exactly what was verified, what was not verified, and why.
 
+## Engineering Principles
+
+- **Problem before solution.** Before introducing a tool, dependency, abstraction, pattern, or configuration, explain the concrete problem it solves and why that problem matters in the current project. Use a real scenario or a minimal reproducible example where practical. Show what happens without the solution, how it addresses the problem, and what trade-offs it introduces. Adopt it only when the evidence justifies the need; otherwise, leave it out.
+- When teaching or explaining an unfamiliar engineering concept, start with the problem and observable behavior before introducing the mechanism. Prefer a small experiment when it helps the contributor make an informed decision.
+
 ## Global Git Rules
 
 - Stage only task-relevant files.
